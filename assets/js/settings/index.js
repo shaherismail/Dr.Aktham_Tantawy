@@ -1,6 +1,6 @@
 // Settings for index.html (Home Page)
 export const PageSettings = {
-    title: "Dr. Aktham | د. أكثم طنطاوي - دكتور أسنان في الزقازيق",
+    title: "دكتور أكثم طنطاوي | عيادة أسنان الزقازيق",
     description: "Dr. Aktham (د. أكثم إسماعيل طنطاوي)، طب الأسنان في الزقازيق. تعرّف على خدمات تقويم الأسنان وطرق الحجز.",
     keywords: "دكتور أكثم طنطاوي, Dr Aktham Tantawy, dr.aktham, عيادة أسنان الزقازيق, دكتور تقويم أسنان في الزقازيق, Aktham Tantawy Dental Clinic",
     dynamicContent: {
